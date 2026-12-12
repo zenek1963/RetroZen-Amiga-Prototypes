@@ -1,6 +1,6 @@
 # RetroZen · projekty dla Amigi
 
-**Prototyp do testów** · status wszystkich 11 wariantów.
+Pierwotny zestaw obejmuje 11 prototypów do testów. PiStorm4000 dla A4000 Desktop Rev.B ma osobne wydanie ze statusem **prototyp w opracowaniu**.
 
 [Pobierz zestaw 11 prototypów z 12.12.2026 w jednym ZIP](https://github.com/zenek1963/RetroZen-Amiga-Prototypes/releases/download/prototypy-2026-12-12/RetroZen-Amiga-Prototypes.zip). W zestawie zbiorczym PiStorm 2K jest w rewizji R01. Aktualną R01b znajdziesz w wierszu A2000 poniżej. Po rozpakowaniu otwórz `README.md`, aby przejść do wybranej rewizji, jej projektu KiCad i dokumentacji.
 
@@ -15,6 +15,7 @@
 | A2000 | [PiStorm X SMD2000 BETA Rev. 2.0](https://github.com/zenek1963/RetroZen-Amiga-Prototypes/releases/download/prototypy-2026-12-12/PISTORM_X_SMD2000_BETA_REV2_0_MASTER.zip) |
 | A2000 | [PiStorm Adapter 2000 R03 ze śledziem HDMI](https://github.com/zenek1963/RetroZen-Amiga-Prototypes/releases/download/prototypy-2026-12-12/PISTORM_ADAPTER2000_R03_MASTER_PCB_HDMI.zip) |
 | A2000 | [PiStorm 2K ALFA 0.1 R01b · Raspberry Pi 4B i śledź microSD](https://github.com/zenek1963/RetroZen-Amiga-Prototypes/releases/tag/pistorm-2k-a2000-r01b) · [wcześniejsza R01](https://github.com/zenek1963/RetroZen-Amiga-Prototypes/releases/download/prototypy-2026-12-12/PiStorm_2K_A2000_ALFA_01_R01_MASTER.zip) |
+| A4000 Desktop Rev.B | [PiStorm4000 V210 · prototyp w opracowaniu](https://github.com/zenek1963/PiStorm4000) · [Pobierz MASTER V210](https://github.com/zenek1963/PiStorm4000/releases/download/v210/PiStorm4000_V210_MASTER_PROTOTYP.zip) |
 | A4000 Desktop | [AGA VideoLink ALFA 0.2 FPC](https://github.com/zenek1963/RetroZen-Amiga-Prototypes/releases/download/prototypy-2026-12-12/AGA_VideoLink_A4000D_ALFA_02_FPC_MASTER.zip) |
 | A3000 Desktop | [ECS VideoLink ALFA 0.1](https://github.com/zenek1963/RetroZen-Amiga-Prototypes/releases/download/prototypy-2026-12-12/ECS_VideoLink_A3000D_ALFA_01_MASTER.zip) |
 
